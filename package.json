@@ -1,0 +1,23 @@
+{
+  "name": "dex-panel-state",
+  "version": "0.0.5",
+  "description": "Panel state toolkit for Orderly DEX hosts",
+  "type": "module",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "exports": { ".": { "import": "./dist/index.mjs", "default": "./dist/index.js" } },
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "repository": { "type": "git", "url": "git+https://github.com/alalal-dot/dex-panel-toolkit.git" },
+  "publishConfig": { "access": "public" },
+  "peerDependencies": {
+    "@orderly.network/hooks": ">=3.0.0",
+    "@orderly.network/i18n": ">=3.0.0",
+    "@orderly.network/plugin-core": ">=3.0.0",
+    "@orderly.network/types": ">=3.0.0",
+    "@orderly.network/ui": ">=3.0.0",
+    "@orderly.network/utils": ">=3.0.0",
+    "react": ">=18",
+    "react-dom": ">=18"
+  }
+}
